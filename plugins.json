@@ -1,0 +1,12 @@
+{
+ "enabled": true,
+ "plugins": [
+ { "path": "performance-optimizer-plugin.js", "enabled": true },
+ { "path": "passive-collector-bots-plugin.js", "enabled": true },
+ { "path": "skill-tree-plugin.js", "enabled": true },
+ { "path": "mod-menu-plugin.js", "enabled": true },
+ { "path": "effects-plugin.js", "enabled": true },
+ { "path": "upgrades-overhaul-plugin.js", "enabled": true },
+ { "path": "advanced-clicker-plugin.js", "enabled": true }
+ ]
+}
